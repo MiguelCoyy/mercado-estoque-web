@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Cadastrar Produto - Mercado Estoque</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<h1>Cadastrar Produto</h1>
+
+<form id="formProduto">
+    <label>Nome do Produto</label>
+    <input type="text" id="nomeProduto" required>
+
+    <label>Quantidade</label>
+    <input type="number" id="quantidade" required>
+
+    <label>Preço</label>
+    <input type="number" step="0.01" id="preco" required>
+
+    <button type="submit">Cadastrar</button>
+    <a href="produtos.html" class="btn-voltar">Voltar para Lista de Produtos</a>
+
+</form>
+
+<script src="../js/produto.js"></script>
+
+</body>
+</html>
